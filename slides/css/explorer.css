@@ -1,0 +1,37 @@
+/* Interactive slides: styles for ../js/explorer.js. Load after n03style.css (it uses its color variables). */
+.fx { font-size:29px; margin:0 0 14px; }
+.fx math, .wk math { display:inline-block; text-align:left; }
+.reveal math { font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math; }
+.xp { display:grid; grid-template-columns:620px 1fr; gap:36px; align-items:center; }
+.xsvg { width:100%; display:block; }
+.reveal .xsvg .xbar { fill:var(--box); stroke:none; }
+.reveal .xsvg .xdot { fill:var(--sub); stroke:#fff; stroke-width:2; }
+.reveal .xsvg .xhist { fill:var(--sub); opacity:.38; stroke:none; }
+.xsvg .xline { stroke:var(--box); stroke-width:4; fill:none; }
+.xsvg .xref { stroke:var(--grey); stroke-width:2.5; stroke-dasharray:7 6; fill:none; }
+.reveal .xsvg .xneg { fill:var(--no); opacity:.6; stroke:none; }
+.xsvg .xax { stroke:var(--ink); stroke-width:2; fill:none; }
+.reveal .xsvg .xcus { fill:var(--box); stroke:#fff; stroke-width:2; }
+.reveal .xsvg text { stroke:none; fill:var(--ink); font-size:17px; }
+.reveal .xsvg .xlab { font-size:20px; }
+.xs { display:grid; grid-template-columns:130px 1fr 56px; gap:14px; align-items:center; font-size:22px; margin-bottom:8px; }
+.xs input { width:100%; accent-color:var(--box); height:26px; }
+.xs b { color:var(--title); }
+.ctl p { margin:8px 0; font-size:22px; }
+.ctl .xsay { background:var(--soft); padding:8px 14px; border-left:5px solid var(--sub); }
+.ctl b { color:var(--title); }
+.ctl .bad { color:var(--no); }
+.ctl .xsim { font-size:19px; color:var(--grey); }
+.xrow { display:flex; flex-wrap:wrap; gap:10px; margin:8px 0; }
+.xrow:empty { display:none; }
+.xbtn { font:inherit; font-size:19px; padding:7px 14px; border:2px solid var(--box); border-radius:8px; background:#fff; color:var(--box); cursor:pointer; }
+.xbtn.go { background:var(--box); color:#fff; }
+.mid2 { align-items:center; }
+.binfo { font-size:24px; margin-left:16px; }
+.binfo b { color:var(--title); }
+.b2 { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
+.memtest .xs { grid-template-columns:340px 1fr 56px; font-size:25px; margin-bottom:26px; }
+.mb { display:grid; grid-template-columns:200px 1fr 80px; gap:20px; align-items:center; font-size:25px; margin-bottom:16px; }
+.mt { background:var(--soft); height:44px; border-radius:6px; overflow:hidden; }
+.mt i { display:block; height:100%; background:var(--box); }
+.mt .alt { background:var(--sub); }

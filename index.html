@@ -1,8 +1,105 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quantitative Methods and Simulation</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:3rem auto;padding:0 1rem;line-height:1.6;color:#222}</style>
-</head><body>
-<h1>Quantitative Methods and Simulation</h1>
-<h2>Topics</h2><p>Coming soon: slides (HTML and PDF) and notebooks for each topic.</p>
-</body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantitative Methods and Simulation — Class materials</title>
+<style>
+  :root { --ink: #1f2933; --soft: #6b7682; --link: #1a63a9; --bg: #ffffff; --line: #d9dee3; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e4e7eb; --soft: #9aa5b1; --link: #8ab4f8; --bg: #15171c; --line: #363b44; } }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: "Segoe UI", -apple-system, Roboto, Arial, sans-serif; line-height: 1.6; }
+  main { max-width: 640px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 1.6rem; margin: 0; }
+  .sub { color: var(--soft); margin: 2px 0 0; }
+  h2 { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--soft);
+       margin: 36px 0 6px; font-weight: 600; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  li { padding: 2px 0; }
+  p { margin: 4px 0; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  /* tabs: without JavaScript, all sections are visible */
+  nav { display: flex; flex-wrap: wrap; gap: 4px 24px; margin: 28px 0 20px; border-bottom: 1px solid var(--line); }
+  nav a { padding: 8px 0; margin-bottom: -1px; color: var(--soft); border-bottom: 3px solid transparent; }
+  nav a:hover { color: var(--ink); text-decoration: none; }
+  nav a[aria-current] { color: var(--ink); font-weight: 600; border-bottom-color: var(--link); }
+  .tabs h2 { display: none; }
+  .tabs section:not(.on) { display: none; }
+  details { border-bottom: 1px solid var(--line); padding: 8px 0; }
+  summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+  details ul { padding: 2px 0 8px 18px; }
+  .dl { color: var(--soft); font-size: .85rem; }
+  .foot { margin-top: 40px; font-size: .85rem; color: var(--soft); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Quantitative Methods and Simulation</h1>
+  <p class="sub">Class materials</p>
+
+  <nav aria-label="Materials">
+    <a href="#slides">Slides</a>
+    <a href="#notebooks">Notebooks</a>
+    <a href="#ai-use">AI use</a>
+  </nav>
+
+  <section id="slides">
+  <h2>Slides</h2>
+  <ul>
+    <li><a href="slides/t00_introduction/index.html">T00 &middot; Introduction to simulation</a></li>
+    <li><a href="slides/t01_distributions/index.html">T01 &middot; Probability distributions</a></li>
+  </ul>
+  </section>
+
+  <section id="notebooks">
+  <h2>Notebooks</h2>
+  <p>The links open in Google Colab. Save a copy in your Drive to keep your work.</p>
+  <!-- one <details> per topic; only the newest one is open -->
+  <details open>
+  <summary>T01 &middot; Probability distributions</summary>
+  <ul>
+    <li><a href="https://colab.research.google.com/github/0b3d/simulation-quantitative-methods/blob/main/notebooks/t01_demo_poisson-arrivals.ipynb">Demo &middot; Poisson arrivals</a> &middot; <a href="notebooks/t01_demo_poisson-arrivals.ipynb" class="dl" download>Download</a></li>
+    <li><a href="https://colab.research.google.com/github/0b3d/simulation-quantitative-methods/blob/main/notebooks/t01_demo_exponential-times.ipynb">Demo &middot; Exponential times</a> &middot; <a href="notebooks/t01_demo_exponential-times.ipynb" class="dl" download>Download</a></li>
+    <li><a href="https://colab.research.google.com/github/0b3d/simulation-quantitative-methods/blob/main/notebooks/t01_demo_normal-vs-triangular.ipynb">Demo &middot; Normal and triangular times</a> &middot; <a href="notebooks/t01_demo_normal-vs-triangular.ipynb" class="dl" download>Download</a></li>
+    <li><a href="https://colab.research.google.com/github/0b3d/simulation-quantitative-methods/blob/main/notebooks/t01_exercise-1-2_expected-value.ipynb">Exercise 1.2 &middot; Mean and variance</a> &middot; <a href="notebooks/t01_exercise-1-2_expected-value.ipynb" class="dl" download>Download</a></li>
+    <li><a href="https://colab.research.google.com/github/0b3d/simulation-quantitative-methods/blob/main/notebooks/t01_exercise-1-3_poisson.ipynb">Exercise 1.3 &middot; Poisson probabilities</a> &middot; <a href="notebooks/t01_exercise-1-3_poisson.ipynb" class="dl" download>Download</a></li>
+    <li><a href="https://colab.research.google.com/github/0b3d/simulation-quantitative-methods/blob/main/notebooks/t01_exercise-1-4_memoryless.ipynb">Exercise 1.4 &middot; The memoryless property</a> &middot; <a href="notebooks/t01_exercise-1-4_memoryless.ipynb" class="dl" download>Download</a></li>
+    <li><a href="https://colab.research.google.com/github/0b3d/simulation-quantitative-methods/blob/main/notebooks/t01_exercise-1-5_triangular.ipynb">Exercise 1.5 &middot; A triangular model</a> &middot; <a href="notebooks/t01_exercise-1-5_triangular.ipynb" class="dl" download>Download</a></li>
+  </ul>
+  </details>
+  </section>
+
+  <section id="ai-use">
+  <h2>AI use</h2>
+  <p>Each exercise and activity says which use of AI is allowed:</p>
+  <ul>
+    <li><strong>AI: not allowed</strong> — do it on your own.</li>
+    <li><strong>AI: as a tutor</strong> — AI may explain ideas, but not solve the task.</li>
+    <li><strong>AI: allowed, declare it</strong> — use AI and say which tool you used and what for.</li>
+  </ul>
+  </section>
+
+  <p class="foot">Credits and licenses: <a href="CREDITS.md">CREDITS.md</a></p>
+</main>
+<script>
+  // Show one section at a time. Each tab has its own link, e.g. index.html#notebooks
+  (function () {
+    var tabs = document.querySelectorAll('nav a'), main = document.querySelector('main');
+    function show() {
+      var id = location.hash.slice(1);
+      if (!document.querySelector('nav a[href="#' + id + '"]')) id = 'slides';
+      tabs.forEach(function (t) {
+        var on = t.hash === '#' + id;
+        if (on) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
+        document.querySelector(t.hash).classList.toggle('on', on);
+      });
+      window.scrollTo(0, 0);
+    }
+    main.classList.add('tabs');
+    window.addEventListener('hashchange', show);
+    show();
+  })();
+</script>
+</body>
+</html>
