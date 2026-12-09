@@ -1,0 +1,11 @@
+# Placeholders keep empty folders visible locally; git ignores them,
+# so a folder reaches GitHub only once it holds something real.
+.gitkeep
+
+__pycache__/
+.ipynb_checkpoints/
+_to_delete/
+node_modules/
+.vscode/
+.DS_Store
+Thumbs.db
